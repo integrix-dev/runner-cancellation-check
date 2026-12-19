@@ -1,0 +1,10 @@
+name: Cancellation timing check
+on: workflow_dispatch
+permissions: {}
+jobs:
+  timer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Timer
+        run: sleep 90
